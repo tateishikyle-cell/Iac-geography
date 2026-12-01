@@ -1,0 +1,6 @@
+{
+  "name": "Atlas 100",
+  "description": "Interactive 100-question world geography answer sheet and study workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
